@@ -1,0 +1,9 @@
+numpy
+pandas
+torch
+transformers
+datasets
+evaluate
+rouge_score
+accelerate
+matplotlib
